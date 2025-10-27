@@ -1,0 +1,15 @@
+# Python / DS
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Data opcional (si tenés archivos pesados)
+data/*.zip
+data/*.7z
+data/*.tar
+data/*.tar.gz
+*.parquet
+*.h5
+*.pkl
